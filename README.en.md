@@ -108,28 +108,3 @@ Edit `CFG` at the top of the script:
 | `SET_PAGE_COVER` | `false` | Also set the cover as the Notion page's banner image |
 | `TIMEZONE` | `'Asia/Tokyo'` | Time zone for dates |
 | `PROP` | — | Notion property name mapping |
-
-## FAQ
-
-**I updated an entry but nothing synced.**
-The script was probably seeing this subject for the first time and only recorded its state. Click the sync button once.
-
-**"Notion 找不到这个数据库" (database not found).**
-Check the database ID, and that the integration has been added under the database's Connections.
-
-**"写入 Notion 失败(400)" (write failed).**
-Usually a property name or type mismatch. Check against the table above.
-
-**Token invalid.**
-Generate a new token and update it from the script menu (「设置 Token / 数据库」).
-
-**I changed my rating on Bangumi but Notion didn't change.**
-By design. For existing entries, Rating / Comment are filled when empty, but existing values are yours to maintain in Notion and are never overwritten.
-
-**"Notion 里有多条同名且没填链接的页面" (multiple same-named pages without a URL).**
-More than one page matched by title, so the script can't tell which one is right. Fill the subject URL (e.g. `https://bgm.tv/subject/12345`) into the Bangumi property of the right page, then click the sync button again.
-
-## Privacy
-
-- Tokens, database ID and username are stored only in your local userscript manager storage, never in the script code.
-- The script only connects to `api.bgm.tv` and `api.notion.com`.

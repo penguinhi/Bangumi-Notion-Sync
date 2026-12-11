@@ -106,28 +106,3 @@
 | `SET_PAGE_COVER` | `false` | 是否同时把封面设成 Notion 页面顶部的大图 |
 | `TIMEZONE` | `'Asia/Tokyo'` | 日期换算用的时区 |
 | `PROP` | — | Notion 属性名映射 |
-
-## 常见问题
-
-**标了却没同步？**
-多半是脚本第一次见到这个条目，只记了当前状态。点一次「同步到 Notion」即可。
-
-**提示「Notion 找不到这个数据库」？**
-检查数据库 ID，以及 Integration 是否已加进数据库的 Connections。
-
-**提示「写入 Notion 失败（400）」？**
-通常是属性名或类型对不上，对照上面的表格检查。
-
-**提示 Token 无效？**
-重新生成 Token，然后从脚本菜单「设置 Token / 数据库」更新。
-
-**在 Bangumi 上改了评分，Notion 没变？**
-这是设计如此。已有条目的 Rating / Comment 为空时会补上，已有值交给你在 Notion 里自己维护，不会被覆盖。
-
-**提示「Notion 里有多条同名且没填链接的页面」？**
-按标题匹配到了不止一条，脚本无法判断是哪一条。给对应页面的 Bangumi 属性填上条目链接（如 `https://bgm.tv/subject/12345`），再点一次「同步到 Notion」。
-
-## 隐私
-
-- Token、数据库 ID 和用户名只保存在你本机的脚本管理器存储里，不写进脚本代码。
-- 脚本只会访问 `api.bgm.tv` 和 `api.notion.com`。
